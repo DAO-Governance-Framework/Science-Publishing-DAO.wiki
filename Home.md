@@ -5,3 +5,8 @@ Test diagram:
 sequenceDiagram
 A ->> B : Arrow
 ```
+
+```mermaid
+sequenceDiagram
+A ->> B : Arrow
+```
